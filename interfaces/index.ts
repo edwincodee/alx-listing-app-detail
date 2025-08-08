@@ -15,6 +15,7 @@ export interface PropertyProps {
     city: string;
     country: string;
   };
+  description: string;
   rating: number;
   category: string[];
   price: number;
